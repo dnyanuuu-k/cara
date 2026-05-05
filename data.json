@@ -1,0 +1,132 @@
+{
+  "products": [
+    {
+      "id": "1001",
+      "name": "Brown utility/work shirt",
+      "brand": "adidas",
+      "price": 78,
+      "description": "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Sint illum eligendi ad dolor voluptatum animi voluptatibus harum illo facere cumque.",
+      "image": "/img/products/f1.jpg"
+    },
+    {
+      "id": "1002",
+      "name": "White floral print shirt with green leaves",
+      "brand": "adidas",
+      "price": 75,
+      "description": "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Sint illum eligendi ad dolor voluptatum animi voluptatibus harum illo facere cumque.",
+      "image": "/img/products/f2.jpg"
+    },
+    {
+      "id": "1003",
+      "name": "Burgundy/cream floral print shirt",
+      "brand": "adidas",
+      "price": 80,
+      "description": "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Sint illum eligendi ad dolor voluptatum animi voluptatibus harum illo facere cumque.",
+      "image": "/img/products/f3.jpg"
+    },
+    {
+      "id": "1004",
+      "name": "Light pink floral print shirt ",
+      "brand": "adidas",
+      "price": 65,
+      "description": "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Sint illum eligendi ad dolor voluptatum animi voluptatibus harum illo facere cumque.",
+      "image": "/img/products/f4.jpg"
+    },
+    {
+      "id": "1005",
+      "name": "Navy shirt with pink floral pattern",
+      "brand": "adidas",
+      "price": 60,
+      "description": "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Sint illum eligendi ad dolor voluptatum animi voluptatibus harum illo facere cumque.",
+      "image": "/img/products/f5.jpg"
+    },
+    {
+      "id": "1006",
+      "name": "Two-tone brown/blue corduroy shirt",
+      "brand": "adidas",
+      "price": 85,
+      "description": "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Sint illum eligendi ad dolor voluptatum animi voluptatibus harum illo facere cumque.",
+      "image": "/img/products/f6.jpg"
+    },
+    {
+      "id": "1007",
+      "name": "Beige pants with floral detail",
+      "brand": "adidas",
+      "price": 78,
+      "description": "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Sint illum eligendi ad dolor voluptatum animi voluptatibus harum illo facere cumque.",
+      "image": "/img/products/f7.jpg"
+    },
+    {
+      "id": "1008",
+      "name": "Gray blouse with cat print design",
+      "brand": "adidas",
+      "price": 85,
+      "description": "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Sint illum eligendi ad dolor voluptatum animi voluptatibus harum illo facere cumque.",
+      "image": "/img/products/f8.jpg"
+    },
+    {
+      "id": "1011",
+      "name": "Light blue long-sleeve shirt",
+      "brand": "adidas",
+      "price": 78,
+      "description": "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Sint illum eligendi ad dolor voluptatum animi voluptatibus harum illo facere cumque.",
+      "image": "/img/products/n1.jpg"
+    },
+    {
+      "id": "1012",
+      "name": "Dark gray patterned long-sleeve shirt",
+      "brand": "adidas",
+      "price": 75,
+      "description": "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Sint illum eligendi ad dolor voluptatum animi voluptatibus harum illo facere cumque.",
+      "image": "/img/products/n2.jpg"
+    },
+    {
+      "id": "1013",
+      "name": "White long-sleeve shirt ",
+      "brand": "adidas",
+      "price": 80,
+      "description": "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Sint illum eligendi ad dolor voluptatum animi voluptatibus harum illo facere cumque.",
+      "image": "/img/products/n3.jpg"
+    },
+    {
+      "id": "1014",
+      "name": "Olive/khaki patterned short-sleeve shirt",
+      "brand": "adidas",
+      "price": 65,
+      "description": "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Sint illum eligendi ad dolor voluptatum animi voluptatibus harum illo facere cumque.",
+      "image": "/img/products/n4.jpg"
+    },
+    {
+      "id": "1015",
+      "name": "Blue denim-style long-sleeve shirt",
+      "brand": "adidas",
+      "price": 60,
+      "description": "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Sint illum eligendi ad dolor voluptatum animi voluptatibus harum illo facere cumque.",
+      "image": "/img/products/n5.jpg"
+    },
+    {
+      "id": "1016",
+      "name": "Gray striped shorts",
+      "brand": "adidas",
+      "price": 85,
+      "description": "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Sint illum eligendi ad dolor voluptatum animi voluptatibus harum illo facere cumque.",
+      "image": "/img/products/n6.jpg"
+    },
+    {
+      "id": "1017",
+      "name": "Brown utility/work shirt",
+      "brand": "adidas",
+      "price": 78,
+      "description": "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Sint illum eligendi ad dolor voluptatum animi voluptatibus harum illo facere cumque.",
+      "image": "/img/products/n7.jpg"
+    },
+    {
+      "id": "1018",
+      "name": "Black short-sleeve button-up shirt",
+      "brand": "adidas",
+      "price": 85,
+      "description": "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Sint illum eligendi ad dolor voluptatum animi voluptatibus harum illo facere cumque.",
+      "image": "/img/products/n8.jpg"
+    }
+  ]
+}
